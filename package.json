@@ -2,7 +2,7 @@
 	"name": "json-ld-block",
 	"version": "0.1.0",
 	"description": "Allow arbitrary JSON-LD to be embedded into posts",
-	"author": "The WordPress Contributors",
+	"author": "gwire",
 	"license": "GPL-2.0-or-later",
 	"main": "build/index.js",
 	"scripts": {

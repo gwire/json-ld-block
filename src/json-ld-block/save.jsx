@@ -15,10 +15,8 @@ import { useBlockProps } from '@wordpress/block-editor';
  *
  * @return {Element} Element to render.
  */
-export default function save() {
+export default function save( props ) {
 	return (
-		<p { ...useBlockProps.save() }>
-			{ 'JSON-LD block – hello from the saved content!' }
-		</p>
+		{ json: props.attributes.json }
 	);
 }

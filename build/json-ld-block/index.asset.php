@@ -1,9 +1,11 @@
 <?php return array(
 	'dependencies' => array(
+		'react',
 		'react-jsx-runtime',
 		'wp-block-editor',
 		'wp-blocks',
+		'wp-components',
 		'wp-i18n'
 	),
-	'version' => 'f785954b721a0bca8588'
+	'version' => '5022ffa81d0f29935b99'
 );
